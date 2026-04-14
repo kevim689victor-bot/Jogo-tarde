@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de adivinhação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game">
+        <h1>🎯 Adivinhe o número</h1>
+        <p>Digite um número de 1 a 10</p>
+
+        <input type="number" id="inputNumero" min="1" max="10" placeholder="Ex: 5">
+
+        <div class="botoes">
+            <button onclick="verificar()">Tentar</button>
+            <button onclick="reiniciar()">Reiniciar</button>
+        </div>
+
+        <p id="mensagem"></p>
+        <p id="tentativas"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
